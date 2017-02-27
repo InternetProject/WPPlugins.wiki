@@ -5,7 +5,7 @@
 
 ## 2. Club Leadership Handler 
     * No Code File. Use ready-made WordPress plugin "wpDataTables"
-    * Descriptions: A WordPress that displays JSON data as a data tables
+    * Descriptions: A WordPress that displays JSON data as a data table
     * Input Variables: JSON data URL (ex. http://thing120170201021741.azurewebsites.net/api/ClubsWS/4/Officers)
 
 
